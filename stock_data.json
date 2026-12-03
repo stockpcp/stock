@@ -18,6 +18,24 @@
   "id": "pine-ss-lvl-bcx-2440x1220-31-13"
  },
  {
+  "Logs": "combi",
+  "Certificate": "CE4",
+  "Grade": "C+/C",
+  "Size": "2500x1250",
+  "Thickness": 15,
+  "Ply": 5,
+  "Crates": 15,
+  "Price": 295.0,
+  "WeightPerCrate": 1629,
+  "VolumePerCrate": 2.812,
+  "SheetsPerCrate": 60,
+  "PayloadLimit": 28500,
+  "Portfolio": "NS",
+  "m3": 42.18,
+  "sku": "combi|NS|CE4|C+/C|2500x1250|15-5",
+  "id": "combi-ns-ce4-c-c-2500x1250-15-5"
+ },
+ {
   "Logs": "euca",
   "Certificate": "CE4",
   "Grade": "C+/C",
