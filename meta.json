@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-04",
-  "skus": 15,
-  "crates": 81,
-  "m3": 212.253,
+  "updated_at": "2026-12-07",
+  "skus": 14,
+  "crates": 66,
+  "m3": 170.073,
   "by_portfolio": {
-    "NS": 7,
+    "NS": 6,
     "SS": 1,
     "ST": 0,
     "NC": 7
