@@ -1,5 +1,23 @@
 [
  {
+  "Logs": "euca",
+  "Certificate": "frame",
+  "Grade": "C+/C",
+  "Size": "2440x1220",
+  "Thickness": 6,
+  "Ply": 3,
+  "Crates": 1,
+  "Price": 385.0,
+  "WeightPerCrate": 1900,
+  "VolumePerCrate": 2.679,
+  "SheetsPerCrate": 150,
+  "PayloadLimit": 28500,
+  "Portfolio": "SS",
+  "m3": 2.679,
+  "sku": "euca|SS|FRAME|C+/C|2440x1220|6-3",
+  "id": "euca-ss-frame-c-c-2440x1220-6-3"
+ },
+ {
   "Logs": "pine",
   "Certificate": "LVL",
   "Grade": "BCX",
@@ -232,23 +250,5 @@
   "m3": 5.358,
   "sku": "pine|NC|NCP|Shop Grade|2440x1220|20-7",
   "id": "pine-nc-ncp-shop-grade-2440x1220-20-7"
- },
- {
-  "Logs": "euca",
-  "Certificate": "CE4",
-  "Grade": "C+/C",
-  "Size": "2440x1220",
-  "Thickness": 6,
-  "Ply": 3,
-  "Crates": 1,
-  "Price": 5.0,
-  "WeightPerCrate": 1721,
-  "VolumePerCrate": 2.679,
-  "SheetsPerCrate": 150,
-  "PayloadLimit": 28500,
-  "Portfolio": "NS",
-  "m3": 2.679,
-  "sku": "euca|NS|CE4|C+/C|2440x1220|6-3",
-  "id": "euca-ns-ce4-c-c-2440x1220-6-3"
  }
 ]
