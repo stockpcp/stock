@@ -54,6 +54,42 @@
   "id": "euca-ns-ce4-c-c-2440x1220-9-5"
  },
  {
+  "Logs": "pine",
+  "Certificate": "CE4",
+  "Grade": "C+/C",
+  "Size": "2440x1220",
+  "Thickness": 27,
+  "Ply": 9,
+  "Crates": 1,
+  "Price": 305.0,
+  "WeightPerCrate": 1446,
+  "VolumePerCrate": 2.652,
+  "SheetsPerCrate": 33,
+  "PayloadLimit": 28500,
+  "Portfolio": "NS",
+  "m3": 2.652,
+  "sku": "pine|NS|CE4|C+/C|2440x1220|27-9",
+  "id": "pine-ns-ce4-c-c-2440x1220-27-9"
+ },
+ {
+  "Logs": "pine",
+  "Certificate": "CE4",
+  "Grade": "C+/C",
+  "Size": "2500x1250",
+  "Thickness": 27,
+  "Ply": 9,
+  "Crates": 1,
+  "Price": 305.0,
+  "WeightPerCrate": 1522,
+  "VolumePerCrate": 2.784,
+  "SheetsPerCrate": 33,
+  "PayloadLimit": 28500,
+  "Portfolio": "NS",
+  "m3": 2.784,
+  "sku": "pine|NS|CE4|C+/C|2500x1250|27-9",
+  "id": "pine-ns-ce4-c-c-2500x1250-27-9"
+ },
+ {
   "Logs": "combi",
   "Certificate": "CE4",
   "Grade": "CDX",
@@ -250,5 +286,23 @@
   "m3": 5.358,
   "sku": "pine|NC|NCP|Shop Grade|2440x1220|20-7",
   "id": "pine-nc-ncp-shop-grade-2440x1220-20-7"
+ },
+ {
+  "Logs": "pine",
+  "Certificate": "ncp",
+  "Grade": "shop grade",
+  "Size": "2500x1250",
+  "Thickness": 27,
+  "Ply": 9,
+  "Crates": 2,
+  "Price": 205.0,
+  "WeightPerCrate": 1530,
+  "VolumePerCrate": 2.784,
+  "SheetsPerCrate": 33,
+  "PayloadLimit": 28500,
+  "Portfolio": "NC",
+  "m3": 5.568,
+  "sku": "pine|NC|NCP|Shop Grade|2500x1250|27-9",
+  "id": "pine-nc-ncp-shop-grade-2500x1250-27-9"
  }
 ]
