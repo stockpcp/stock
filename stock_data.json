@@ -36,6 +36,24 @@
   "id": "pine-ss-lvl-bcx-2440x1220-31-13"
  },
  {
+  "Logs": "combi e",
+  "Certificate": "frame",
+  "Grade": "C+/C",
+  "Size": "2440x1220",
+  "Thickness": 21,
+  "Ply": 7,
+  "Crates": 5,
+  "Price": 335.0,
+  "WeightPerCrate": 1600,
+  "VolumePerCrate": 2.563,
+  "SheetsPerCrate": 43,
+  "PayloadLimit": 28500,
+  "Portfolio": "SS",
+  "m3": 12.815,
+  "sku": "combi e|SS|FRAME|C+/C|2440x1220|21-7",
+  "id": "combi-e-ss-frame-c-c-2440x1220-21-7"
+ },
+ {
   "Logs": "euca",
   "Certificate": "CE4",
   "Grade": "C+/C",
@@ -52,6 +70,24 @@
   "m3": 2.679,
   "sku": "euca|NS|CE4|C+/C|2440x1220|9-5",
   "id": "euca-ns-ce4-c-c-2440x1220-9-5"
+ },
+ {
+  "Logs": "euca",
+  "Certificate": "frame",
+  "Grade": "C+/C",
+  "Size": "2440x1220",
+  "Thickness": 21,
+  "Ply": 7,
+  "Crates": 3,
+  "Price": 335.0,
+  "WeightPerCrate": 1867,
+  "VolumePerCrate": 2.563,
+  "SheetsPerCrate": 43,
+  "PayloadLimit": 28500,
+  "Portfolio": "SS",
+  "m3": 7.689,
+  "sku": "euca|SS|FRAME|C+/C|2440x1220|21-7",
+  "id": "euca-ss-frame-c-c-2440x1220-21-7"
  },
  {
   "Logs": "pine",
@@ -106,24 +142,6 @@
   "m3": 5.568,
   "sku": "pine|NS|CE4|C+/C|2500x1250|27-9",
   "id": "pine-ns-ce4-c-c-2500x1250-27-9"
- },
- {
-  "Logs": "pine",
-  "Certificate": "CE4",
-  "Grade": "C+/C",
-  "Size": "2440x1220",
-  "Thickness": 15,
-  "Ply": 5,
-  "Crates": 1,
-  "Price": 300.0,
-  "WeightPerCrate": 1428,
-  "VolumePerCrate": 2.679,
-  "SheetsPerCrate": 60,
-  "PayloadLimit": 28500,
-  "Portfolio": "NS",
-  "m3": 2.679,
-  "sku": "pine|NS|CE4|C+/C|2440x1220|15-5",
-  "id": "pine-ns-ce4-c-c-2440x1220-15-5"
  },
  {
   "Logs": "pine",
@@ -214,6 +232,24 @@
   "m3": 2.679,
   "sku": "euca|NS|CE4|C+/C|2440x1220|15-5",
   "id": "euca-ns-ce4-c-c-2440x1220-15-5"
+ },
+ {
+  "Logs": "combi",
+  "Certificate": "ncp",
+  "Grade": "falldown",
+  "Size": "2440x1220",
+  "Thickness": 30,
+  "Ply": 11,
+  "Crates": 1,
+  "Price": 235.0,
+  "WeightPerCrate": 1740,
+  "VolumePerCrate": 2.679,
+  "SheetsPerCrate": 30,
+  "PayloadLimit": 28500,
+  "Portfolio": "NC",
+  "m3": 2.679,
+  "sku": "combi|NC|NCP|Falldown|2440x1220|30-11",
+  "id": "combi-nc-ncp-falldown-2440x1220-30-11"
  },
  {
   "Logs": "euca",
